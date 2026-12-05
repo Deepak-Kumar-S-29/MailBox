@@ -1,0 +1,6 @@
+From: deepak
+To: alice
+Subject: notes
+Date: 04 Dec 2026, 11:24
+
+send notes

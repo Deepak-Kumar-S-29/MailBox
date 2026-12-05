@@ -1,0 +1,6 @@
+From: bob
+To: alice
+Subject: notes
+Date: 03 Dec 2026, 22:03
+
+notes
